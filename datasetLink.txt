@@ -1,0 +1,7 @@
+past :https://github.com/wso2-attic/product-das/blob/master/modules/samples/publishers/httpd-logs/resources/access.log
+
+new :https://github.com/njektt/ApacheLog-Dataset/blob/main/src/data/promjetDec2021.log
+
+
+
+
